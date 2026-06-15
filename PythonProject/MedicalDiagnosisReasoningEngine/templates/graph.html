@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Disease Analytics</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>📊 Disease Analytics</h1>
+
+    <img src="{{ url_for('static', filename='graph.png') }}"
+         alt="Disease Graph">
+
+    <div class="nav">
+
+        <a href="/dashboard">Dashboard</a>
+        <a href="/history">History</a>
+        <a href="/">Home</a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

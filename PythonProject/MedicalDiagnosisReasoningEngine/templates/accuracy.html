@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Accuracy Report</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎯 Model Accuracy Report</h1>
+
+    <div class="accuracy-box">
+
+        <h2>{{ accuracy }}%</h2>
+
+        <p>
+            Current Machine Learning Model Accuracy
+        </p>
+
+    </div>
+
+    <div class="nav">
+
+        <a href="/dashboard">Dashboard</a>
+        <a href="/">Home</a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Patient History</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📜 Patient History</h1>
+
+    <table>
+
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+            <th>Disease</th>
+            <th>Doctor</th>
+        </tr>
+
+        {% for row in rows %}
+
+        <tr>
+            <td>{{ row[0] }}</td>
+            <td>{{ row[1] }}</td>
+            <td>{{ row[2] }}</td>
+            <td>{{ row[3] }}</td>
+            <td>{{ row[14] }}</td>
+            <td>{{ row[15] }}</td>
+        </tr>
+
+        {% endfor %}
+
+    </table>
+
+    <div class="nav">
+
+        <a href="/dashboard">Dashboard</a>
+        <a href="/graph">Analytics</a>
+        <a href="/">Home</a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

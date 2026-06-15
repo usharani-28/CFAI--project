@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🔐 Medical System Login</h1>
+
+    <form action="/dashboard">
+
+        <label>Username</label>
+
+        <input
+            type="text"
+            placeholder="Enter Username"
+            required
+        >
+
+        <label>Password</label>
+
+        <input
+            type="password"
+            placeholder="Enter Password"
+            required
+        >
+
+        <button type="submit">
+            Login
+        </button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
